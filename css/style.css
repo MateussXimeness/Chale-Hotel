@@ -4,13 +4,13 @@
 }
 
 body{
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 15px;
     background: #fff url(img/bg.jpg);
 }
 
 #container {
-    background: #ede9cc;
+    background: #ede9cc url(/img/bg-container.png) top center repeat-y;
     margin: 0 auto;
     min-width: 740px;
     max-width: 1180px;
@@ -115,4 +115,75 @@ ul#navegacao a:hover{
     width: 226px;
     height: 164px;
     float: right;
+}
+
+#principal {
+    float: left;
+    width: 50%;
+    background: url(/img/bg-area-principal.png) top left repeat-x;
+    padding: 15px 0px;
+
+
+}
+
+#lateral{
+    float: right;
+    width: 50%;
+    background: url(/img/bg-area-lateral.png) top left repeat-x;
+    padding: 20px 0px;
+
+
+}
+
+.conteudo{
+    margin: 0 auto;
+    width: 90%;
+
+
+}
+
+#rodape{
+    clear: both;
+    padding: 16px;
+    background: #fff url(/img/bg-rodape.png) top repeat-x;
+    color: #7d7640;
+}
+
+
+h2 {
+    color: #7d7640;
+    font-size: 1.1em;
+    padding: 5px 0px;
+}
+
+p {
+    font-size: 1em;
+    margin-bottom: 10px;
+}
+
+#beneficios li {
+    padding: 8px;
+    height: 6em;
+}
+
+#beneficios li a img{
+    float: left;
+    margin-right: 10px;
+}
+
+#beneficios li a p{
+    font-size: .8em;
+    color: #000;
+}
+
+#beneficios li h3{
+    font-size: 1em;
+    color: #615b2d;
+    padding: 5px 0;
+    background: url(/img/ornamento.png) no-repeat right center;
+}
+
+#beneficios li:hover{
+    background: #fdf6be;
+    cursor: pointer;
 }
